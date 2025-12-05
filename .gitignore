@@ -1,0 +1,35 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore virtual environment
+venv/
+env/
+ENV/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE configs
+.vscode/
+.idea/
+
+# Ignore uploaded/temporary files
+instance/
+*.log
+
+# Ignore compiled files
+*.sqlite3
+*.db
+
+# Ignore build / packaging
+build/
+dist/
+*.egg-info/
+
+# Ignore OS backup files
+*.orig
+*.bak

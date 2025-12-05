@@ -1,0 +1,7 @@
+Flask
+numpy
+pandas
+python-dateutil
+Werkzeug
+Jinja2
+MarkupSafe
